@@ -1,5 +1,11 @@
 # Segment Morph Studio
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/98dea29c-fd5e-419b-95c0-4ce7ce150c9f"
+       width="50%"
+       alt="Segment Morph animation" />
+</p>
+
 A browser-local editor that morphs uploaded SVG line drawings in a configurable, automatically repeating sequence. Each step has independently adjustable movement and hold durations. Export animated SVG, standalone HTML, single SVG frames, or JSON projects. Export FPS and stroke color/weight overrides are configurable.
 
 ## Privacy and architecture
